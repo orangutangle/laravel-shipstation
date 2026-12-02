@@ -1,0 +1,29 @@
+{
+    "name": "mootpoint/laravel-shipstation",
+    "description": "Laravel 12 wrapper for compwright/shipstation-php",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.4",
+        "compwright/shipstation-php": "^1.4",
+        "illuminate/contracts": "^12.0",
+        "illuminate/support": "^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Mootpoint\\LaravelShipStation\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Mootpoint\\LaravelShipStation\\ShipStationServiceProvider"
+            ],
+            "aliases": {
+                "ShipStation": "Mootpoint\\LaravelShipStation\\Facades\\ShipStation"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
